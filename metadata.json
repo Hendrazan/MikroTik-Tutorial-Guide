@@ -1,0 +1,5 @@
+{
+  "name": "MikroTik Tutorial Guide",
+  "description": "An interactive tutorial application for MikroTik RouterOS menu items. Select a menu item from the sidebar to get a detailed, AI-generated explanation of its function and usage.",
+  "requestFramePermissions": []
+}
